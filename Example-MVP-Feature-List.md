@@ -28,9 +28,13 @@ NotInsta, a social media app, is a website for users to share pictures/posts, se
 * Link to live site
 * Link to Wiki docs
 
+-----------------------------------
+
 # Bonus Features
 ## 6. AWS Implementation
 * When submitting a post, logged in users can upload image files of approved file extensions.
+
+-----------------------------------
 
 # Future Features
 ## 7. Following
