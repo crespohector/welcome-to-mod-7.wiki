@@ -21,24 +21,21 @@ NotInsta, a social media app, is a website for users to share pictures/posts, se
 * Logged in users can edit and delete their own comments.
 * All users can view the comments on a post
 
-## 5. Production README
-* Brief explanation of what the app is and does.
-* How to start development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
+-----------------------------------
+
+# Future Features
+## 5. Following
+* Logged in users can follow and unfollow other users.
+* Logged in users can view their followers and who they follow.
+
+## 6. Likes
+* Logged in users can like and unlike posts
 
 -----------------------------------
 
 # Bonus Features
-## 6. AWS Implementation
+## 7. AWS Implementation
 * When submitting a post, logged in users can upload image files of approved file extensions.
 
------------------------------------
-
-# Future Features
-## 7. Following
-* Logged in users can follow and unfollow other users.
-
-## 8. Likes
-* Logged in users can like and unlike posts
+## 8. Search
+* Logged in users can search other user's profiles and view them.
