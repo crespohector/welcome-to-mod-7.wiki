@@ -103,19 +103,3 @@
   * When I'm on the `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
     * I can click "Delete" to permanently delete a Comment I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
-
-
-# Future Implementations
-## 3. Following
-* Logged in users can follow and unfollow other users.
-* Logged in users can view their followers and who they follow.
-
-## 4. Likes
-* Logged in users can like and unlike posts
-
-# Bonus Features
-## 5. AWS Implementation
-* When submitting a post, logged in users can upload image files of approved file extensions.
-
-## 6. Search
-* Logged in users can search other user's profiles and view them.
