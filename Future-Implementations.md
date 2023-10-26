@@ -1,4 +1,4 @@
-# Future Implementations
+# Future Feature Implementations
 ## Following
 * Logged-in users can follow and unfollow other users.
 * Logged-in users can view their followers and who they follow.
