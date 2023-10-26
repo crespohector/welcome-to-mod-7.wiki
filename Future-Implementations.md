@@ -7,8 +7,8 @@
 * Logged-in users can like and unlike posts
 
 # Bonus Features
-## AWS Implementation
-* When submitting a post, logged-in users can upload image files of approved file extensions.
+## Notifications
+* Logged-in users can receive a notification when a user follows them or likes their tweet.
 
 ## Search
 * Logged-in users can search other user's profiles and view them.
